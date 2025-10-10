@@ -6,5 +6,5 @@ export default function Home() {
             <h1 className="tex-3x1 font-bold">bem vindo a pagina inicial</h1>
             <p className="wt-4 text-gary-700">esta e a seção Home</p>
         </section>
-    )
+    );
 }

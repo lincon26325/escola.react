@@ -1,8 +1,8 @@
 import React from "react";
-import NavBar from "./components/NavB";
+import NavBar from "./components/navbar";
 import Home from "./components/home";
-import Escola from "./components/Escola";
-import SobreMim from "./components/SobreMim";
+import Escola from "./components/escola";
+import SobreMim from "./components/sobreMim";
 import "./index.css";
 
 export default function App() {
