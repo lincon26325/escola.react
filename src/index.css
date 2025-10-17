@@ -10,6 +10,15 @@ body {
   text-align: center;
   padding-top: 70px;
 }
+/*--footer--*/
+footer {
+  color: white;
+  position: fixed;
+  bottom:0;
+  width: 100%;
+  background-color: #0077cc;
+}
+/*--navbar--*/
 nav {
   background-color: #0077cc;
   padding: 15px;
@@ -20,7 +29,7 @@ nav {
   justify-content: center;
   gap: 28px;
 }
-nav a{
+nav a {
   color: white;
   text-decoration: none;
   font-size: 18px;
